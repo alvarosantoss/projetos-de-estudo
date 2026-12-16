@@ -9,6 +9,7 @@
 </head>
 
 <body>
+  <div class="center"></div>
   <fieldset>
     <label for="nome">Nome: </label>
     <input type="text" id="nome" name="nome" placeholder="Digite seu nome" required>
@@ -16,9 +17,9 @@
     <input type="text" id="email" name="email" placeholder="Digite seu email" required>
     <label for="Telefone">Telefone: </label>
     <input type="number" id="number" name="number[]" placeholder="Qual é o seu numero" required>
-
     <label for="data de nascimento">Data de nascimento:</label>
-    <input type="number" id="number" name="number" placeholder="Numero de Telefone" required>
+    <input type="number" id="number" name="number" placeholder="Data de nascimento" required>
+    Turno que deseja trabalhar:  
     <input type="radio" name="turno" value="manhã">
     <label>tarde</label>
 
@@ -30,19 +31,21 @@
     <label>noite</label>
     <select>
       <h1>lista de interesses</h1>
-      select id="curso" name="curso">
-      <option>Informática</option>
-      <option>academico</option>
-      <option>agroindustria</option>
-      <option>quimica</option>
+      select id="serviço" name="curso">
+      <option>Gerente</option>
+      <option>Pizzaiolo</option>
+      <option>Funcionario do caixa</option>
+      <option>Entregador</option>
     </select>
-    <label for="obs">Observações:</label>
+    <label for="obs">Restiçaoes:</label>
 
     <textarea id="obs" name="obs" name="Algumas Observações"></textarea>
 
-    <button type="submit"> Envia formulario para EEEP </button>
+    <button type="submit"> Envia formulario</button>
 
   </fieldset>
+</div>
 </body>
+
 
 </html>
